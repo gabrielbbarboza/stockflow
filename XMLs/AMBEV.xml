@@ -15,7 +15,7 @@
         <prod>
           <cProd>12345</cProd>
           <xProd>CERVEJA SPATEN LATA 350ML</xProd>
-          <qCom>120.0000</qCom>
+          <qCom>800.000</qCom>
           <uCom>UN</uCom>
         </prod>
       </det>
@@ -24,7 +24,7 @@
         <prod>
           <cProd>67890</cProd>
           <xProd>REFRIGERANTE GUARANA ANTARCTICA 2L</xProd>
-          <qCom>48.0000</qCom>
+          <qCom>50.000</qCom>
           <uCom>UN</uCom>
         </prod>
       </det>
@@ -33,7 +33,7 @@
         <prod>
           <cProd>55443</cProd>
           <xProd>AGUA MINERAL AMA SEM GAS 500ML</xProd> 
-          <qCom>200.0000</qCom>
+          <qCom>60.000</qCom>
           <uCom>UN</uCom>
         </prod>
       </det>
