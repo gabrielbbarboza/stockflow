@@ -3,14 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StockFlow | Controle de Recebimento</title>
+    <title>CD ESTOQUE - GERENCIAMENTO DE ESTOQUE GERAL</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
 
-    <!-- ══ HEADER ══════════════════════════════════════════ -->
     <header class="winthor-header text-white p-3 flex justify-between items-center sticky top-0 z-50">
         <div class="flex items-center gap-4">
             <span class="font-black tracking-tighter text-lg italic">
@@ -33,7 +32,6 @@
         </div>
     </header>
 
-    <!-- ══ LOGIN ════════════════════════════════════════════ -->
     <div id="auth-screen" class="fixed inset-0 bg-slate-200 flex items-center justify-center z-[300]">
         <div class="winthor-card p-10 w-96 space-y-6 text-center">
             <h1 class="text-2xl font-black text-blue-900 uppercase">Login</h1>
@@ -43,7 +41,6 @@
         </div>
     </div>
 
-    <!-- ══ CONTEÚDO PRINCIPAL ══════════════════════════════ -->
     <main id="app-content" class="hidden p-4 space-y-4">
 
         <!-- DASHBOARD -->
@@ -65,7 +62,6 @@
             <div id="grid-estoque-fornecedor" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
         </section>
 
-        <!-- CONFERÊNCIA -->
         <section id="aba-conferencia" class="hidden space-y-4">
             <div id="box-import-xml" class="hidden winthor-card p-4 flex justify-between items-center bg-slate-50 border-dashed border-2">
                 <span class="font-bold uppercase text-xs">Importar Nova NF-e (.xml)</span>
@@ -76,7 +72,6 @@
             <div id="list-conferencia" class="space-y-4"></div>
         </section>
 
-        <!-- FISCAL -->
         <section id="aba-fiscal" class="hidden space-y-2">
             <div class="winthor-card overflow-x-auto">
                 <table class="w-full text-left">
@@ -103,7 +98,6 @@
 
     </main>
 
-    <!-- ══ MODAL CONFERÊNCIA ════════════════════════════════ -->
     <div id="modal-conferencia" class="hidden fixed inset-0 bg-black/60 z-[400] flex items-center justify-center p-4">
         <div class="winthor-card w-full max-w-sm p-0 overflow-hidden">
             <div class="winthor-table-header p-3">Conferência de Item</div>
@@ -127,7 +121,6 @@
         </div>
     </div>
 
-    <!-- ══ MODAL USUÁRIOS ══════════════════════════════════ -->
     <div id="modal-usuarios" role="dialog" aria-modal="true" aria-labelledby="mu-titulo">
         <div class="mu-box">
             <div class="mu-header">
@@ -164,7 +157,6 @@
                     </button>
                 </div>
 
-                <!-- Painel: Lista -->
                 <div id="mu-pane-lista" style="display:none">
                     <div id="mu-lista-container"></div>
                     <p id="list-usuarios-empty" class="hidden">Nenhum usuário encontrado.</p>
@@ -173,7 +165,6 @@
         </div>
     </div>
 
-    <!-- ══ SCRIPTS (ES Modules) ════════════════════════════ -->
     <script type="module" src="js/app.js"></script>
 
 </body>
